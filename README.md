@@ -22,7 +22,7 @@ The roastery logs every roast in Artisan (`.alog` files), but nobody analysed th
 4. **Indexes the report** (chunked, embedded, stored in Pinecone) so people can ask questions in a **chat interface**, for example "compare the Brazilian coffees from the last two reports".
 5. **Deletes processed files** so they are not analysed twice.
 
-![Workflow](docs/images/n8n-Analyze-PDFs-workflow.gif)
+![Workflow](docs/images/n8n-Analyze-PDFs-workflow-gif.gif)
 
 ## Architecture
 
