@@ -2,6 +2,8 @@
 
 # ToKawa Coffee Quality Reporting: n8n + LLM automation for a specialty coffee roastery
 
+This automation was made as a final project of post-graduate studies called "Business Intelligence and Artificial Intelligence in Business Decision Making" at Warsaw University of Economics (SGH). 
+
 Weekly roast-repeatability reports and a chat assistant over historical roast data, built with self-hosted n8n, Claude and a vector database for a specialty roastery in Szczecin, Poland (ToKawa). It runs in production on the roastery's own computer.
 
 > This project was built as my postgraduate thesis (Warsaw School of Economics, *Knowledge acquisition from small-business data using n8n automation*). Results below come from real roast data. The company's raw data is not published.
